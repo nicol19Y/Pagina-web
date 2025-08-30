@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Aventura Ecuador 2024 - Viaje de un Mes</title>
+    <style></style>
+  </head>
+  <body>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-container">
+        <div class="header">
+          <div class="group-title">Grupo 3</div>
+
+          <div class="dropdown-container">
+            <button class="dropdown-btn" onclick="toggleDropdown()">
+              Integrantes
+              <span class="dropdown-arrow">▼</span>
+            </button>
+
+            <div class="dropdown-content" id="dropdownContent">
+              <div class="dropdown-item">
+                <div>Nicol Figueroa</div>
+              </div>
+              <div class="dropdown-item">
+                <div>Salomé Guerrero</div>
+              </div>
+              <div class="dropdown-item">
+                <div>Samuel Flores</div>
+              </div>
+              <div class="dropdown-item">
+                <div>Juliana Bueno</div>
+              </div>
+              <div class="dropdown-item">
+                <div>Juan Sierra</div>
+              </div>
+              <div class="dropdown-item">
+                <div>Any Quintero</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h1 class="">Visita ecuador</h1>
+        <p>Una experiencia inolvidable</p>
+
+        <div class="images-grid">
+          <div class="image-box imagen1">
+            <img src="./imagenes/hero_1.jpg" alt="Laguna Ecuador 1" />
+          </div>
+          <div class="image-box imagen2">
+            <img src="./imagenes/hero_2.jpg" alt="Laguna Ecuador 2" />
+          </div>
+          <div class="image-box imagen3">
+            <img src="./imagenes/Imagen_ecuador.jpg" alt="Laguna Ecuador 3" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Información General -->
+    <section class="section">
+      <h2>Información Esencial</h2>
+      <div class="info-grid">
+        <div class="info-card">
+          <!-- Imagen SVG arriba -->
+          <div class="req-illustration" aria-hidden="true">
+            <img
+              src="./imagenes/undraw_terms_sx63.svg"
+              alt="Icono de requisitos"
+              class="req-svg"
+            />
+          </div>
+          <h3>📋 Requisitos</h3>
+          <p>
+            <strong>Documentos:</strong> Pasaporte vigente (6 meses), formulario
+            de registro aduanero, tarjeta andina de migración
+          </p>
+          <p><strong>Moneda:</strong> Dólar estadounidense (USD)</p>
+          <p><strong>Idioma:</strong> Español</p>
+        </div>
+
+        <div class="info-card">
+          <div class="req-illustration" aria-hidden="true">
+            <img
+              src="./imagenes/undraw_sunlight_m10w.svg"
+              alt="Icono de requisitos"
+              class="req-svg"
+            />
+          </div>
+          <h3>🌡️ Clima</h3>
+          <p>Temperaturas variables según la región:</p>
+          <ul style="margin-top: 0.5rem; padding-left: 1rem">
+            <li>Costa: 22-28°C (cálido)</li>
+            <li>Sierra: 8-20°C (templado/frío)</li>
+            <li>Galápagos: 22-28°C (tropical)</li>
+          </ul>
+        </div>
+        <div class="info-card">
+          <div class="req-illustration" aria-hidden="true">
+            <img
+              src="./imagenes/undraw_aircraft_usu4.svg"
+              alt="Icono de requisitos"
+              class="req-svg"
+              style="width: 320px"
+            />
+          </div>
+          <h3>✈️ Vuelos</h3>
+          <p><strong>Aerolínea:</strong> Avianca</p>
+          <p>
+            <strong>Ruta:</strong> Bucaramanga → Bogotá (1h 10min) → espera en
+            Bogota (1-2 horas) → Bogota → Quito (2h 15 min)
+          </p>
+          <p><strong>Duración:</strong> 7h 15min (ida) / 6h 20min (regreso)</p>
+          <p><strong>Equipaje:</strong> 10kg mano + 23kg bodega</p>
+        </div>
+      </div>
+
+      <div class="price-highlight">
+        <!-- Columna izquierda con SVG -->
+        <div class="price-illustration">
+          <img src="./imagenes/undraw_vault_tyfh.svg" alt="Inversión total" />
+        </div>
+
+        <!-- Columna derecha con textos -->
+        <div class="price-info">
+          <h3>💰 Inversión Total</h3>
+          <p>Por persona - Todo incluido</p>
+          <p>
+            📊 $1,693,900 vuelos + $1,916,000 alojamiento + $8,108,000
+            experiencias y alimentación
+          </p>
+          <div class="price">$11,717,900 COP</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Destinos Imperdibles -->
+    <section class="destinations">
+      <div class="section">
+        <h2>Destinos Imperdibles</h2>
+        <div class="destinations-grid">
+          <div class="destination-card cultural">
+            <div
+              class="card-background"
+              style="background-image: url('./Imagenes/centro_mundo.jpeg')"
+            ></div>
+            <div class="card-overlay"></div>
+            <div class="card-content">
+              <h4>Ciudad mitad del mundo</h4>
+              <span class="time">4-5 horas</span>
+            </div>
+          </div>
+
+          <div class="destination-card nature">
+            <div
+              class="card-background"
+              style="background-image: url('./Imagenes/isla_galapagos.avif')"
+            ></div>
+            <div class="card-overlay"></div>
+            <div class="card-content">
+              <h4>Islas galápagos</h4>
+              <span class="time">5 días</span>
+            </div>
+          </div>
+
+          <div class="destination-card adventure">
+            <div
+              class="card-background"
+              style="background-image: url('./Imagenes/cotopaxi.jpg')"
+            ></div>
+            <div class="card-overlay"></div>
+            <div class="card-content">
+              <h4>Parque nacional cotopaxi</h4>
+              <span class="time">5 días</span>
+            </div>
+          </div>
+
+          <div class="destination-card nature">
+            <div
+              class="card-background"
+              style="background-image: url('./Imagenes/cuicocha.jpg')"
+            ></div>
+            <div class="card-overlay"></div>
+            <div class="card-content">
+              <h4>Laguna Cuicocha</h4>
+              <span class="time">3 días</span>
+            </div>
+          </div>
+
+          <div class="destination-card cultural">
+            <div
+              class="card-background"
+              style="background-image: url('./Imagenes/cuenca.webp')"
+            ></div>
+            <div class="card-overlay"></div>
+            <div class="card-content">
+              <h4>Ciudad de cuenca</h4>
+              <span class="time">3 días</span>
+            </div>
+          </div>
+
+          <div class="destination-card nature">
+            <div
+              class="card-background"
+              style="background-image: url('./Imagenes/isla_de_plata.jpg')"
+            ></div>
+            <div class="card-overlay"></div>
+            <div class="card-content">
+              <h4>Isla de la Plata</h4>
+              <span class="time">3 días</span>
+            </div>
+          </div>
+
+          <div class="destination-card adventure">
+            <div
+              class="card-background"
+              style="background-image: url('./Imagenes/quilotoa.jpg')"
+            ></div>
+            <div class="card-overlay"></div>
+            <div class="card-content">
+              <h4>Laguna quilotoa</h4>
+              <span class="time">3 días</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Itinerario -->
+    <section class="section" id="itinerario">
+      <h2>Itinerario Completo</h2>
+      <div class="itinerary-grid">
+        <!-- Semana 1 -->
+        <div class="week-card cultural" onclick="openModal('week1')">
+          <div
+            class="card-background"
+            style="background-image: url('./imagenes/cultura_ecuador.webp')"
+          ></div>
+          <div class="card-overlay"></div>
+          <div class="card-content">
+            <h4>🏛️ Semana 1: Cultura y Ciudades Históricas</h4>
+          </div>
+        </div>
+
+        <!-- Semana 2 -->
+        <div class="week-card nature" onclick="openModal('week2')">
+          <div
+            class="card-background"
+            style="background-image: url('./imagenes/quilotoa.jpg')"
+          ></div>
+          <div class="card-overlay"></div>
+          <div class="card-content">
+            <h4>🏞️ Semana 2: Lagunas y Paisajes Naturales</h4>
+          </div>
+        </div>
+
+        <!-- Semana 3 -->
+        <div class="week-card adventure" onclick="openModal('week3')">
+          <div
+            class="card-background"
+            style="background-image: url('./imagenes/cotopaxi.jpg')"
+          ></div>
+          <div class="card-overlay"></div>
+          <div class="card-content">
+            <h4>⛰️ Semana 3: Volcanes y Aventura Natural</h4>
+          </div>
+        </div>
+
+        <!-- Semana 4 -->
+        <div class="week-card nature" onclick="openModal('week4')">
+          <div
+            class="card-background"
+            style="background-image: url('./imagenes/isla_galapagos.avif')"
+          ></div>
+          <div class="card-overlay"></div>
+          <div class="card-content">
+            <h4>🏝️ Semana 4: Islas y Vida Marina</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modal -->
+    <div id="modal" class="modal">
+      <div class="modal-content">
+        <div id="modal-header" class="modal-header">
+          <span class="close" onclick="closeModal()">&times;</span>
+          <h3 id="modal-title"></h3>
+        </div>
+        <div class="modal-body">
+          <div id="modal-details"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+      // Datos del itinerario para cada semana
+      const weekData = {
+        week1: {
+          title: "🏛️ Semana 1: Cultura y Ciudades Históricas",
+          background: "./imagenes/cultura_ecuador.webp",
+          details: `
+            <p><strong>Día 1:</strong> Ciudad Mitad del Mundo (4-5 horas). Desde Centro Quito → 40min 🚗</p>
+            <p><strong>Días 2-4:</strong> Quito (Centro Histórico, Teleférico, mercado artesanal).</p>
+            <p><strong>Día 5:</strong> Vuelo Quito → Cuenca (1h).</p>
+            <p><strong>Días 5-7:</strong> Cuenca (Catedral Nueva, Museo del Sombrero).</p>
+            <p><strong>Día 8:</strong> Traslado a Otavalo (1h vuelo + 2h bus).</p>
+            <p><strong>Incluye:</strong> Alojamiento en hoteles boutique, guías especializados en historia colonial, entradas a museos y sitios arqueológicos, transporte privado.</p>
+          `,
+        },
+        week2: {
+          title: "🏞️ Semana 2: Lagunas y Paisajes Naturales",
+          background: "./imagenes/quilotoa.jpg",
+          details: `
+            <p><strong>Días 9-11:</strong> Laguna Cuicocha (senderismo, lancha, comunidades indígenas).</p>
+            <p><strong>Días 12-14:</strong> Laguna Quilotoa (kayak, caminata al cráter).</p>
+            <p><strong>Día 15:</strong> Traslado a Cotopaxi (2h bus).</p>
+            <p><strong>Incluye:</strong> Hospedaje en cabañas ecológicas, actividades de ecoturismo, equipos para senderismo, comidas típicas andinas, transporte 4x4.</p>
+          `,
+        },
+        week3: {
+          title: "⛰️ Semana 3: Volcanes y Aventura Natural",
+          background: "./imagenes/cotopaxi.jpg",
+          details: `
+            <p><strong>Días 16-20:</strong> Parque Nacional Cotopaxi (Refugio José Rivas, caballos salvajes, cóndores).</p>
+            <p><strong>Días 21-22:</strong> Quito (mercado artesanal, descanso, gastronomía local).</p>
+            <p><strong>Incluye:</strong> Alojamiento en refugios de montaña, equipos de alta montaña, guías expertos en montañismo, comidas energéticas, seguro de aventura.</p>
+          `,
+        },
+        week4: {
+          title: "🏝️ Semana 4: Islas y Vida Marina",
+          background: "./imagenes/isla_galapagos.avif",
+          details: `
+            <p><strong>Día 23:</strong> Vuelo Quito → Galápagos (2h).</p>
+            <p><strong>Días 23-27:</strong> Santa Cruz, Playa Tortuga Bay, snorkel con leones marinos.</p>
+            <p><strong>Días 28-30:</strong> Isla de la Plata (avistamiento ballenas, caminatas guiadas).</p>
+            <p><strong>Día 31:</strong> Regreso a Quito.</p>
+            <p><strong>Incluye:</strong> Hospedaje en eco-lodges, excursiones en yate, equipos de snorkel y buceo, guías naturalistas certificados, todas las comidas, vuelos internos.</p>
+          `,
+        },
+      };
+
+      // Funciones globales para el modal
+      window.openModal = function (weekId) {
+        const modal = document.getElementById("modal");
+        const modalTitle = document.getElementById("modal-title");
+        const modalDetails = document.getElementById("modal-details");
+        const modalHeader = document.getElementById("modal-header");
+
+        const week = weekData[weekId];
+
+        modalTitle.textContent = week.title;
+        modalDetails.innerHTML = week.details;
+        modalHeader.style.backgroundImage = `url('${week.background}')`;
+
+        modal.classList.add("active");
+        document.body.style.overflow = "hidden";
+      };
+
+      window.closeModal = function () {
+        const modal = document.getElementById("modal");
+        modal.classList.remove("active");
+        document.body.style.overflow = "auto";
+      };
+
+      // Event listeners cuando el DOM esté listo
+      document.addEventListener("DOMContentLoaded", function () {
+        // Cerrar modal al hacer click fuera de él
+        window.onclick = function (event) {
+          const modal = document.getElementById("modal");
+          if (event.target === modal) {
+            closeModal();
+          }
+        };
+
+        // Cerrar modal con tecla Escape
+        document.addEventListener("keydown", function (event) {
+          if (event.key === "Escape") {
+            closeModal();
+          }
+        });
+
+        // Smooth scroll para el botón CTA
+        const ctaButton = document.querySelector(".cta-button");
+        if (ctaButton) {
+          ctaButton.addEventListener("click", function (e) {
+            e.preventDefault();
+            const itinerario = document.getElementById("itinerario");
+            if (itinerario) {
+              itinerario.scrollIntoView({
+                behavior: "smooth",
+              });
+            }
+          });
+        }
+      });
+
+      function toggleDropdown() {
+        const dropdown = document.getElementById("dropdownContent");
+        const button = document.querySelector(".dropdown-btn");
+
+        dropdown.classList.toggle("show");
+        button.classList.toggle("active");
+      }
+
+      // Cerrar el dropdown al hacer clic fuera de él
+      window.onclick = function (event) {
+        if (
+          !event.target.matches(".dropdown-btn") &&
+          !event.target.closest(".dropdown-container")
+        ) {
+          const dropdown = document.getElementById("dropdownContent");
+          const button = document.querySelector(".dropdown-btn");
+
+          if (dropdown.classList.contains("show")) {
+            dropdown.classList.remove("show");
+            button.classList.remove("active");
+          }
+        }
+      };
+    </script>
+  </body>
+</html>
